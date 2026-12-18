@@ -47,9 +47,9 @@ export default function Projects() {
     () => [
       {
         title: "StayBook",
-        link: "https://staybook-k6yj.onrender.com/",
+        link: "https://stay-book-zeta.vercel.app/",
         bgColor: "#3D0000",
-        image: isMobile ? img1 : photo1, // Mobile vs desktop image
+        image: isMobile ? photo1 : photo1, // Mobile vs desktop image
       },
     ],
     [isMobile] 
